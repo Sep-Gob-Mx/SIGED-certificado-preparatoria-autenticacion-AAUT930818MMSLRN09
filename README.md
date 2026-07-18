@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AAUT930818MMSLRN09
+AAUT930818MMSLRN09
